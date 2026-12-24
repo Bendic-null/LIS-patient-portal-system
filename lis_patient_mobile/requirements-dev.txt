@@ -1,0 +1,3 @@
+# Native preview and CLI tooling stay out of the browser bundle.
+-r requirements.txt
+flet[cli,desktop]==1.1.4

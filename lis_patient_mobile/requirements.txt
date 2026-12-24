@@ -1,0 +1,2 @@
+# Browser runtime only. Flet packages these dependencies for Pyodide.
+flet==1.1.4
